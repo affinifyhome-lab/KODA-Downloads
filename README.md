@@ -2,51 +2,49 @@
 
 **English** · [Português](#português)
 
-Official public installers for **KODA Desktop** (Electron app that opens `https://kodahub.space/codex/setup`).
+Official public installers for **KODA Desktop** (Electron shell loading `https://kodahub.space/codex/setup`).
 
-This repository is the download source for all desktop platforms. Use only files attached to a release in this repository.
+This repository hosts official KODA Desktop installers. Only files attached to a published release are available to install.
 
-## Available installers — v3.0.4
+---
 
-| Platform | Status | File | Approx. size |
-|----------|--------|------|--------------|
-| **Windows** x64 | ✅ **Beta — available** | [`KODA-win-x64.exe`](../../releases/latest/download/KODA-win-x64.exe) | ~127 MB (~121 MiB) |
-| **Linux** x64 | ✅ **Available — AppImage** | [`KODA-linux-x64.AppImage`](../../releases/latest/download/KODA-linux-x64.AppImage) | ~144 MB (~137 MiB) |
-| **macOS** Intel x64 | ✅ **Available** | [`KODA-mac-x64.dmg`](../../releases/latest/download/KODA-mac-x64.dmg) | ~162 MB (~154 MiB) |
-| **macOS** Apple Silicon arm64 | ✅ **Available** | [`KODA-mac-arm64.dmg`](../../releases/latest/download/KODA-mac-arm64.dmg) | ~158 MB (~151 MiB) |
+## Available downloads
 
-All four installers are attached to the [v3.0.4 release](../../releases/tag/v3.0.4).
+| Platform | Status | File |
+|----------|--------|------|
+| **Windows** x64 | ✅ **Beta — available; in-app updates** | [`KODA-win-x64.exe`](../../releases/latest/download/KODA-win-x64.exe) |
+| **macOS** Apple Silicon | ✅ Available — manual updates | [`KODA-mac-arm64.dmg`](../../releases/latest/download/KODA-mac-arm64.dmg) |
+| **macOS** Intel | ✅ Available — manual updates | [`KODA-mac-x64.dmg`](../../releases/latest/download/KODA-mac-x64.dmg) |
+| **Linux** x64 | ✅ Available — manual updates | [`KODA-linux-x64.AppImage`](../../releases/latest/download/KODA-linux-x64.AppImage) |
+
+> **Latest tagged release:** see [Releases](../../releases).
+
+---
 
 ## Windows (beta)
 
-1. Download **`KODA-win-x64.exe`**. If the file is only about 10 MB, delete it and download it again.
+1. Download **`KODA-win-x64.exe`** (~127 MB / ~121 MiB). If the file is ~10 MB, delete it and download again.
 2. Wait until the download reaches **100%**.
 3. Run the installer from **File Explorer** — do not use **Open** from the browser download bar.
-4. If Windows SmartScreen appears, choose **More info → Run anyway**. This build is not Authenticode-signed yet.
+4. If Windows SmartScreen appears, choose **More info → Run anyway**. This build is not Authenticode-signed yet (beta).
 
-After installation, KODA opens the desktop setup at `https://kodahub.space/codex/setup`. A valid session continues to the workspace.
+After install, KODA opens the desktop setup at `https://kodahub.space/codex/setup`. A valid session continues to the workspace.
 
-## Linux x64 (AppImage)
+New Windows Desktop releases download in the app and install when it restarts. Uninstalling and downloading again is not required.
 
-1. Download [`KODA-linux-x64.AppImage`](../../releases/latest/download/KODA-linux-x64.AppImage).
-2. In a terminal, make it executable and launch it:
+---
 
-   ```bash
-   chmod +x KODA-linux-x64.AppImage
-   ./KODA-linux-x64.AppImage
-   ```
+## macOS & Linux
 
-## macOS
+Download the installer matching the computer's processor from the [latest release](../../releases/latest). macOS and Linux do not have in-app update feeds yet; install a newer release manually. Do not use unofficial mirrors.
 
-1. Choose **`KODA-mac-x64.dmg`** for an Intel Mac or **`KODA-mac-arm64.dmg`** for Apple Silicon.
-2. Open the `.dmg` and drag KODA to **Applications**.
-3. These builds are not signed or notarized yet. If macOS shows a security prompt, confirm that the installer came from this repository's official release before allowing it to open.
+---
 
 ## Safety
 
-- **Source of truth:** files attached to [GitHub Releases](../../releases) in this repository.
-- **Application source:** [affinifyhome-lab/Project_Koda](https://github.com/affinifyhome-lab/Project_Koda).
-- No account or payment is required to download.
+- **Source of truth:** only files attached to [GitHub Releases](../../releases) in this repo.
+- **Open source app:** [affinifyhome-lab/Project_Koda](https://github.com/affinifyhome-lab/Project_Koda)
+- **No account required** to download. No payment on this page.
 
 Questions: [kodahub.space](https://kodahub.space) · Affinify
 
@@ -54,72 +52,64 @@ Questions: [kodahub.space](https://kodahub.space) · Affinify
 
 # Português
 
-Instaladores públicos oficiais do **KODA Desktop** (aplicativo Electron que abre `https://kodahub.space/codex/setup`).
+Instaladores públicos oficiais do **KODA Desktop** (shell Electron que abre `https://kodahub.space/codex/setup`).
 
-Este repositório é a fonte de download para todas as plataformas desktop. Use apenas arquivos anexados a uma release deste repositório.
+Este repositório hospeda instaladores oficiais do KODA Desktop. Instale apenas arquivos anexados a um release publicado.
 
-## Instaladores disponíveis — v3.0.4
+---
 
-| Plataforma | Status | Arquivo | Tamanho aprox. |
-|------------|--------|---------|----------------|
-| **Windows** x64 | ✅ **Beta — disponível** | [`KODA-win-x64.exe`](../../releases/latest/download/KODA-win-x64.exe) | ~127 MB (~121 MiB) |
-| **Linux** x64 | ✅ **Disponível — AppImage** | [`KODA-linux-x64.AppImage`](../../releases/latest/download/KODA-linux-x64.AppImage) | ~144 MB (~137 MiB) |
-| **macOS** Intel x64 | ✅ **Disponível** | [`KODA-mac-x64.dmg`](../../releases/latest/download/KODA-mac-x64.dmg) | ~162 MB (~154 MiB) |
-| **macOS** Apple Silicon arm64 | ✅ **Disponível** | [`KODA-mac-arm64.dmg`](../../releases/latest/download/KODA-mac-arm64.dmg) | ~158 MB (~151 MiB) |
+## Downloads disponíveis
 
-Os quatro instaladores estão anexados à [release v3.0.4](../../releases/tag/v3.0.4).
+| Plataforma | Status | Arquivo |
+|------------|--------|---------|
+| **Windows** x64 | ✅ **Beta — disponível; atualização no app** | [`KODA-win-x64.exe`](../../releases/latest/download/KODA-win-x64.exe) |
+| **macOS** Apple Silicon | ✅ Disponível — atualização manual | [`KODA-mac-arm64.dmg`](../../releases/latest/download/KODA-mac-arm64.dmg) |
+| **macOS** Intel | ✅ Disponível — atualização manual | [`KODA-mac-x64.dmg`](../../releases/latest/download/KODA-mac-x64.dmg) |
+| **Linux** x64 | ✅ Disponível — atualização manual | [`KODA-linux-x64.AppImage`](../../releases/latest/download/KODA-linux-x64.AppImage) |
+
+> **Release mais recente:** veja [Releases](../../releases).
+
+---
 
 ## Windows (beta)
 
-1. Baixe **`KODA-win-x64.exe`**. Se o arquivo tiver apenas cerca de 10 MB, apague e baixe novamente.
+1. Baixe **`KODA-win-x64.exe`** (~127 MB / ~121 MiB). Se o arquivo tiver ~10 MB, apague e baixe de novo.
 2. Aguarde **100%** do download.
-3. Execute pelo **Explorador de Arquivos** — não use **Abrir** na barra de downloads do navegador.
-4. Se o SmartScreen aparecer, escolha **Mais informações → Executar assim mesmo**. Este build ainda não tem assinatura Authenticode.
+3. Execute pelo **Explorer** — não use **Abrir** na barra de download do navegador.
+4. Se o SmartScreen aparecer, escolha **Mais informações → Executar assim mesmo**. Este build ainda não tem assinatura Authenticode (beta).
 
 Após instalar, o KODA abre o setup do Desktop em `https://kodahub.space/codex/setup`. Uma sessão válida segue direto para o workspace.
 
-## Linux x64 (AppImage)
+Novas versões do Desktop para Windows são baixadas pelo próprio app e instaladas ao reiniciar. Não é necessário desinstalar nem baixar novamente.
 
-1. Baixe [`KODA-linux-x64.AppImage`](../../releases/latest/download/KODA-linux-x64.AppImage).
-2. No terminal, torne o arquivo executável e abra o app:
+---
 
-   ```bash
-   chmod +x KODA-linux-x64.AppImage
-   ./KODA-linux-x64.AppImage
-   ```
+## macOS e Linux
 
-## macOS
+Baixe o instalador compatível com o processador do computador no [release mais recente](../../releases/latest). macOS e Linux ainda não têm feed de atualização no app; instale uma nova versão manualmente. Não use espelhos não oficiais.
 
-1. Escolha **`KODA-mac-x64.dmg`** para Mac Intel ou **`KODA-mac-arm64.dmg`** para Apple Silicon.
-2. Abra o `.dmg` e arraste o KODA para **Aplicativos**.
-3. Estes builds ainda não têm assinatura nem notarização. Se o macOS mostrar um aviso de segurança, confirme que o instalador veio da release oficial deste repositório antes de permitir a abertura.
+---
 
 ## Segurança
 
-- **Fonte oficial:** arquivos anexados às [GitHub Releases](../../releases) deste repositório.
-- **Código-fonte do aplicativo:** [affinifyhome-lab/Project_Koda](https://github.com/affinifyhome-lab/Project_Koda).
-- Não é necessário criar conta nem pagar para baixar.
+- **Fonte oficial:** apenas arquivos em [GitHub Releases](../../releases) neste repositório.
+- **App:** [affinifyhome-lab/Project_Koda](https://github.com/affinifyhome-lab/Project_Koda)
+- **Sem conta** para baixar. Sem pagamento nesta página.
 
 Dúvidas: [kodahub.space](https://kodahub.space) · Affinify
 
-## Verification of published downloads
+---
 
-| # | Check | File in release `v3.0.4` |
-|---|-------|---------------------------|
-| 1 | Windows x64 | `KODA-win-x64.exe` |
-| 2 | Linux x64 AppImage | `KODA-linux-x64.AppImage` |
-| 3 | macOS Intel x64 | `KODA-mac-x64.dmg` |
-| 4 | macOS Apple Silicon arm64 | `KODA-mac-arm64.dmg` |
+## Smoke — downloads multiplataforma (CI / QA)
 
-Do not mark a platform as available until its installer appears as an asset in this repository's release.
+Checklist rápido após tag `v*.*.*` ou `workflow_dispatch`:
 
-## Verificação dos downloads publicados
+| # | Verificação | Comando / onde |
+|---|-------------|----------------|
+| 1 | README local lista os instaladores para os três sistemas | `npx vitest run tests/unit/docs/koda-downloads-readme.test.ts` |
+| 2 | Notas de release geradas do template | job `Gerar notas do release` em `.github/workflows/desktop-release.yml` |
+| 3 | Artefatos Windows, macOS ARM64/Intel e Linux no release | GitHub → KODA-Downloads → Releases → assets desta tabela |
+| 4 | README público sincronizado | job `Sincronizar README do KODA-Downloads` (requer `gh auth`) |
+| 5 | Ícone no instalador | `electron/icon.png` + `npm run desktop:icon` antes de cada `desktop:pack:*` |
 
-| # | Verificação | Arquivo na release `v3.0.4` |
-|---|-------------|------------------------------|
-| 1 | Windows x64 | `KODA-win-x64.exe` |
-| 2 | Linux x64 AppImage | `KODA-linux-x64.AppImage` |
-| 3 | macOS Intel x64 | `KODA-mac-x64.dmg` |
-| 4 | macOS Apple Silicon arm64 | `KODA-mac-arm64.dmg` |
-
-Não marque uma plataforma como disponível até que o instalador correspondente apareça como asset na release deste repositório.
+O workflow envia os arquivos diretamente ao rascunho da release e não usa a cota de armazenamento de artefatos do GitHub Actions.
