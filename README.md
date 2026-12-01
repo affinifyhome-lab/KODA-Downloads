@@ -23,7 +23,7 @@ This repository hosts official KODA Desktop installers. Only files attached to a
 
 ## Windows (beta)
 
-1. Download **`KODA-win-x64.exe`** (~127 MB / ~121 MiB). If the file is ~10 MB, delete it and download again.
+1. Download **`KODA-win-x64.exe`** (~144 MB / ~137 MiB). If the file is ~10 MB, delete it and download again.
 2. Wait until the download reaches **100%**.
 3. Run the installer from **File Explorer** — do not use **Open** from the browser download bar.
 4. If Windows SmartScreen appears, choose **More info → Run anyway**. This build is not Authenticode-signed yet (beta).
@@ -73,7 +73,7 @@ Este repositório hospeda instaladores oficiais do KODA Desktop. Instale apenas 
 
 ## Windows (beta)
 
-1. Baixe **`KODA-win-x64.exe`** (~127 MB / ~121 MiB). Se o arquivo tiver ~10 MB, apague e baixe de novo.
+1. Baixe **`KODA-win-x64.exe`** (~144 MB / ~137 MiB). Se o arquivo tiver ~10 MB, apague e baixe de novo.
 2. Aguarde **100%** do download.
 3. Execute pelo **Explorer** — não use **Abrir** na barra de download do navegador.
 4. Se o SmartScreen aparecer, escolha **Mais informações → Executar assim mesmo**. Este build ainda não tem assinatura Authenticode (beta).
